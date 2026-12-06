@@ -70,8 +70,10 @@ ledger still names no other keeper across forty-eight years.
 ## TO CONFIRM — gaps in this record
 
 - **The opening interview at the house.** What was actually asked and answered.
-- **Did the step-back declaration fire?** *"I used to do what you are learning to
-  do. I chose to stop."* The goodbye line landed; this one is unrecorded.
+- ~~**Did the step-back declaration fire?**~~ **Resolved: ruled fired** (`session.json`,
+  and `characters/npcs/rosa-vega.json` "WHY SHE STOPPED"). The written line never
+  landed, but the substance did: she stopped for another person, more than ten years
+  ago. The Ep 8 player recap relies on this.
 - **The envelope from Vivian** — did it arrive at {{pc:4}}'s address?
 - **T7** — {{pc:4}}'s brown-edged photograph. Was it shown and retired?
 - **S1 #2** — the two dancers agreeing warmly about a wrong date. Did it play?

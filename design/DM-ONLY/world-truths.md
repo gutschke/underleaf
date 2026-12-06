@@ -87,6 +87,25 @@ This is the recurring theme. Players will keep proposing casts that *seem* small
 
 Retro-causality and time travel concentrate this lesson. The DM should expect players to keep testing the boundaries, and the answers should not feel arbitrary — they should feel like the world is being read by someone with a consistent rubric, even when the rubric inverts player intuition.
 
+### Imagined futures are not in the block (DM ruling 2026-12-05)
+
+*DM head canon. Never voiced at the table, not even by Nia (facts-ledger §51).*
+
+**The block contains the daydream. It does not contain the fight.** When someone imagines how things could go — an argument rehearsed in a queue, a fall pictured at the edge of a roof, a plan they talk themselves out of — the imagining is a real event in the block: a thought, at a place and a time. What was imagined is not. It was never part of the block, so no edit ever had to make room for it, and nothing about it has to be undone, remembered, or paid for.
+
+Two consequences, both consistent with "Past, present, future are all there" above:
+
+- **Choice is real.** The block holds one future: the one in which people chose what they chose. A future nobody chose is not a fainter copy stored somewhere; it does not exist. Seen from outside, the choices are already part of the block. Seen from inside, by anyone who lives through time in order, they are still choices. Both descriptions are true; neither is said at the table.
+- **Edits need a path.** A change is allowed only if a sequence of allowed changes connects it to the rest of the block. An imagined event has no such path, so it can leave no trace — no déjà vu, no "I remember both", no one who recalls it except as something they imagined.
+
+**In play:**
+
+- A character's daydream or intrusive thought is ordinary psychology. If a player asks whether it was magic: *"No magic — that was just you."*
+- **Nothing in a daydream may later come true as described.** If it does, the daydream reads as a premonition, and the magic system has none.
+- **Narration wording:** *imagines, daydreams, plays it out in his head.* Never *sees, glimpses, a vision of, what could have been.*
+- **If a player tries to cast on something that only might happen** (stop a future nobody has chosen yet): nothing is there to act on. A cast works on what is happening or has happened — something already coming at someone counts, because it is already coming. Say so in plain words, and quote no price.
+- **This is where a Season 2 scientist can start**, if the slow reveal reaches the shape of the block. Until then it stays DM-side.
+
 ## Precise phrasing — single-timeline discipline
 
 The cosmology above is precise; the phrasing that describes it needs to be equally precise, or the wrong mechanism quietly imports itself into DM notes and player-facing narration. This section is the authoritative phrasing rubric — apply it when writing DM notes, NPC descriptions, scene text, and any explanation of a magic effect.
