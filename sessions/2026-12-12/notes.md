@@ -24,6 +24,11 @@ observation of the table. Played detail wins over the run-guide wherever they di
 - **{{pc:4}} reached Nia** — his first cast on purpose, Cheap. She cycled back, took
   the tote and the printer, and left. He was hoarse afterwards.
 - **Nia's friend didn't come.**
+- **The mango delight — as written** *(DM, 2026-12-21)*. The sticker said BACK BY
+  POPULAR DEMAND; the cashier said it has always been the house special. There was a
+  lot of back-and-forth at the table between "back by popular demand" and "it's been
+  our favourite for years", and **the players certainly noticed.** That is S1 #3,
+  fired. Nobody connected it to anything, and nobody should be told what it was.
 
 ## What did not happen
 
@@ -44,18 +49,17 @@ fact the next session is built on.
   does not exist at the table.
 - **The tote and printer are with Nia.** Nothing is owed back.
 - **Being noticed:** the printer was the only backed cast, so **one tick each for
-  {{pc:1}} and his two backers.** Nobody is past Settled.
+  {{pc:1}} and his two backers** ({{pc:2}} and {{pc:5}}, as the DM recalls). Nobody is past Settled.
 - **In-game:** it is still the afternoon of Saturday 27 March 2027.
 
 ## Not recorded — ask only if it starts to matter
 
-1. **Who backed the printer, and the reasons they gave.** It decides which two PCs
-   carry a tick besides {{pc:1}}.
+1. **Who backed the printer, and the reasons they gave.** *(2026-12-21: the DM
+   recalls {{pc:2}} and {{pc:5}}, not certain; their reasons were not recorded.)*
 2. **Which past moments the players raised in "Magic, or just you?"**, and so which
    verdicts were actually spoken. *(A verdict said at the table is canon; the sheet's
    unsaid verdicts are still only prep.)*
-3. Whether the **mango-delight "house special"** beat ran at Quickly. If it didn't,
-   that drip of the world agreeing with something wrong is still owed.
+3. ~~Whether the mango-delight beat ran.~~ It did (*What landed*).
 4. Whether either **"Later. Just us." slip** (Kai; {{pc:1}}'s father) was handed over.
 5. Whether the replay opened with **{{pc:5}}'s daydream at Quickly**.
 6. Whether anyone asked **how Nia knows so much**, and so whether the invented answer

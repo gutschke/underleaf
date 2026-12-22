@@ -3055,6 +3055,9 @@ nothing from it is recorded.*
   printer with her. **Nothing is owed back** (§52's "if anyone but Nia" branch never
   opened).
 - **Nia's friend did not come.**
+- **The mango delight (S1 #3), as written** *(DM, 2026-12-21)*: the sticker against the
+  cashier's "always the house special" became a running back-and-forth at the table,
+  and the players noticed. Fired; nobody connected it to anything.
 
 ### What did not fire
 
@@ -3071,7 +3074,8 @@ nothing from it is recorded.*
   to clear.
 - **Being noticed (the private tally):** one tick each for {{pc:1}} and his two printer
   backers. **Who the backers were, and their reasons, were not recorded.** Everyone is
-  Settled.
+  Settled. *(2026-12-21: the DM recalls the backers as {{pc:2}} and {{pc:5}}, not
+  certain.)*
 - **Moments of release:** {{pc:2}} has hers (§49). The other four still pay the extra
   step for trying on purpose. *(§50: {{pc:4}}'s quoted prices already count it;
   {{pc:5}} stepping in holstered is not trying.)*
@@ -3082,8 +3086,7 @@ nothing from it is recorded.*
 ### Not recorded
 
 Which past moments were raised in "Magic, or just you?", and so which verdicts on
-`episodes/008-lunch-in-twos/dm/past-moments.md` were actually spoken · whether the
-mango-delight beat ran (**if not, S1 #3 is still owed**) · whether either "Later. Just
+`episodes/008-lunch-in-twos/dm/past-moments.md` were actually spoken · whether either "Later. Just
 us." slip was handed over · whether anyone asked how Nia knows about them (§52's
 invented answer) · whether the lake's strangers were described before the clock ran out.
 **Treat each as unspoken until the DM says otherwise:** an unsaid verdict is still prep.
