@@ -3,7 +3,7 @@
 >
 > **Snapshot of the cross-campaign facts ledger as of Ep 8 prep.** The canonical version lives at [`../../../design/DM-ONLY/facts-ledger.md`](../../../design/DM-ONLY/facts-ledger.md); this snapshot exists for the DM's binder and print bundle. **Do not edit this copy — edit the master and re-snapshot.**
 >
-> **What is new since the last snapshot:** Ep 8 prep, revised 2026-10-10: magic pricing rulings; mango delight; Nia's answers carry the word magic; Nia's knowledge (Bea); lunch in twos moved to Scene 4; Ep 8 ticks count with no step possible; played-at-the-table details.
+> **What is new since the last snapshot:** Re-snapshotted 2026-12-21 after the session was played (2026-12-12): adds §53, the played record.
 >
 > **Source uses `{{pc:N}}` template variables** per public-repo hygiene.
 
@@ -3034,3 +3034,56 @@ version wins**.)*
   from how it's told. **Nia doesn't know where Bea is and never says Bea is safe**
   (Bea's location stays DM-only, §50). **Not Rosa:** she has never met anyone else who
   keeps a book like hers (Ep 6).
+
+## 53. Ep 8 played — Lunch in Twos (2026-12-12)
+
+**First established:** Ep 8 (played). *The played record is `sessions/2026-12-12/notes.md`.
+The DM reported that the session "played out pretty much as planned" and had nothing
+to add, so this section is short. **Where it differs from §52 (prep canon), this wins.**
+An earlier attempt at the episode was voided by the table; nothing from it is canon and
+nothing from it is recorded.*
+
+### What fired
+
+- **All five were told plainly, and each was told what their own magic is.** Each holds
+  `world/player-handout-magic.md` and their own slip. The domains in §50 and §52 are now
+  **table knowledge**, in Nia's words.
+- **The printer, as §52 has it:** {{pc:1}}, backed by two of the others with their own
+  reasons, Cheap, no roll. The table has seen a spoken price move from Costly to Cheap.
+- **The gull:** {{pc:5}} stepped between; it took a snack bag. His first named cast.
+- **{{pc:4}} reached Nia**, Cheap; she came back for the tote and took it and the
+  printer with her. **Nothing is owed back** (§52's "if anyone but Nia" branch never
+  opened).
+- **Nia's friend did not come.**
+
+### What did not fire
+
+- **The five made no cast of their own** after Nia left. Nobody at the lake was helped
+  by magic. Nothing failed; nothing was attempted.
+- **No player asked what the next thing would cost**; the DM narrated the closing image.
+- **So no PC has yet cast unprompted.** Each has at most one deliberate cast, all with
+  Nia present. Season 2's premise (at-will casting, §50's ruling) is not yet true at
+  the table, and the next session has to make it true.
+
+### State carried forward
+
+- **Stress: zero on all five.** The outline's "Ep 8's stress clears in Ep 9" has nothing
+  to clear.
+- **Being noticed (the private tally):** one tick each for {{pc:1}} and his two printer
+  backers. **Who the backers were, and their reasons, were not recorded.** Everyone is
+  Settled.
+- **Moments of release:** {{pc:2}} has hers (§49). The other four still pay the extra
+  step for trying on purpose. *(§50: {{pc:4}}'s quoted prices already count it;
+  {{pc:5}} stepping in holstered is not trying.)*
+- **No new names were spoken.** Denise Huang (§52) never reached the table: **delete,
+  not demote** (`../../../design/DM-ONLY/authoring-rules.md` §1b).
+- **In-game time:** the session ended on the afternoon of Saturday 27 March 2027.
+
+### Not recorded
+
+Which past moments were raised in "Magic, or just you?", and so which verdicts on
+`episodes/008-lunch-in-twos/dm/past-moments.md` were actually spoken · whether the
+mango-delight beat ran (**if not, S1 #3 is still owed**) · whether either "Later. Just
+us." slip was handed over · whether anyone asked how Nia knows about them (§52's
+invented answer) · whether the lake's strangers were described before the clock ran out.
+**Treat each as unspoken until the DM says otherwise:** an unsaid verdict is still prep.

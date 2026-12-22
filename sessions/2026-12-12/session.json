@@ -1,0 +1,37 @@
+{
+  "$schemaVersion": "0.1.0",
+  "name": "2026-12-12 — Lunch in Twos",
+  "date": "2026-12-12",
+  "inGameDate": "Saturday 27 March 2027",
+  "episode": "008-lunch-in-twos",
+  "scenes": [
+    "Recap read aloud; snacks from Quickly; the drive out along Fulton",
+    "Nia on the bench; all five are told; her friend doesn't come",
+    "The printer: Costly alone, Cheap with two backers; five pages in the tray",
+    "\"Magic, or just you?\" — each of the five is told what their magic is; the gull",
+    "Nia leaves; the tote; Dakota reaches her",
+    "The lake, on their own"
+  ],
+  "scenesNotReached": [
+    "The five's own cast for a stranger at the lake: no cast was made",
+    "A player asking what the next thing would cost: the closing line was narrated"
+  ],
+  "presentPcs": [
+    "Morgan Reyes",
+    "Priya Iyer",
+    "Mira Sun",
+    "Dakota Whitmore",
+    "Marcus \"Mars\" Faraone"
+  ],
+  "summary": "The Season 1 finale, replayed. At Spreckels Lake, Nia Chen told the five plainly that all of them can do this. Her printer jammed; Morgan said one sentence, backed by two of the others with their own reasons, and five pages turned out to have printed: the rules. Over snacks she told each of them what their magic is. A gull dived at Priya's snack and Mars stepped between. Nia's friend didn't come. She left her tote; Dakota said her full name and she cycled back for it. 'Do one without me.' They did not, yet.",
+  "drift": [],
+  "marks": [
+    {"pc": "Morgan Reyes", "category": "Learned something true about The Quiet, the world, or another character", "note": "PROPOSED, DM to confirm — the printer."},
+    {"pc": "Priya Iyer", "category": "Learned something true about The Quiet, the world, or another character", "note": "PROPOSED, DM to confirm — the hum is the other half of her magic."},
+    {"pc": "Mira Sun", "category": "Learned something true about The Quiet, the world, or another character", "note": "PROPOSED, DM to confirm — what the outlines are."},
+    {"pc": "Dakota Whitmore", "category": "Took a meaningful risk for someone else", "note": "PROPOSED, DM to confirm — reached for Nia on purpose."},
+    {"pc": "Marcus \"Mars\" Faraone", "category": "Took a meaningful risk for someone else", "note": "PROPOSED, DM to confirm — the gull."}
+  ],
+  "partyStateAtEnd": "Stress 0 on all five. No new names. Nia has her tote and printer. One being-noticed tick each for Morgan and his two printer backers (who they were was not recorded).",
+  "dmReflections": "See notes.md in this directory. The record is thin: the DM reported that the session ran as written and had nothing to add."
+}
