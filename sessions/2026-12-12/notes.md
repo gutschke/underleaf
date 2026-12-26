@@ -65,15 +65,16 @@ fact the next session is built on.
 6. Whether anyone asked **how Nia knows so much**, and so whether the invented answer
    (Bea called her about the five) was spoken.
 
-## Marks — PROPOSED, for the DM to confirm
+## Marks — counted 2026-12-26 (DM)
+
+Proposed at close-out and counted by the DM after Ep 9. Mira, Dakota and Mars had
+already ticked the proposed category since their last advancement, so each takes the
+nearest unticked one.
 
 | PC | Mark | Why |
 |---|---|---|
 | {{pc:1}} | Learned something true about the world | Said one sentence and watched it turn out true. |
 | {{pc:2}} | Learned something true about another character | The hum: her headaches are the other half of her magic. |
-| {{pc:3}} | Learned something true about the world | Told what the outlines are. |
-| {{pc:4}} | Took a meaningful risk for someone else | Reached for Nia, on purpose, in front of the four who don't trust him. |
-| {{pc:5}} | Took a meaningful risk for someone else | Stepped in front of the gull. |
-
-*(Proposed from the plan, not from the table. If the players marked their own sheets
-that night, theirs win.)*
+| {{pc:3}} | Took on a complication that will matter later | Told what the outlines are; the shapes of what's missing are hers to see from now on. *(Proposed: learned something true, already ticked.)* |
+| {{pc:4}} | Learned something true about the world | Reached Nia on purpose; the reach is real, the charm never was. *(Proposed: took a risk, already ticked.)* |
+| {{pc:5}} | Learned something true about the world | The gull, named as it happened. *(Proposed: took a risk, already ticked.)* |

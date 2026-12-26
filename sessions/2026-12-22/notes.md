@@ -118,7 +118,7 @@ wherever they differ. Details the account didn't give were filled in from the ru
 ## Marks — the DM's best guess, applied 2026-12-26
 
 Marks were not taken at the table; the DM asked for a best guess. Each takes a category
-the PC had not yet ticked since their last advancement. Everyone is now at **3 / 5**.
+the PC had not yet ticked since their last advancement. With Ep 8's marks counted the same day, everyone is at **4 / 5**.
 
 | PC | Mark | Why |
 |---|---|---|

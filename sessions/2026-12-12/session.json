@@ -26,11 +26,31 @@
   "summary": "The Season 1 finale, replayed. At Spreckels Lake, Nia Chen told the five plainly that all of them can do this. Her printer jammed; Morgan said one sentence, backed by two of the others with their own reasons, and five pages turned out to have printed: the rules. Over snacks she told each of them what their magic is. A gull dived at Priya's snack and Mars stepped between. Nia's friend didn't come. She left her tote; Dakota said her full name and she cycled back for it. 'Do one without me.' They did not, yet.",
   "drift": [],
   "marks": [
-    {"pc": "Morgan Reyes", "category": "Learned something true about The Quiet, the world, or another character", "note": "PROPOSED, DM to confirm — the printer."},
-    {"pc": "Priya Iyer", "category": "Learned something true about The Quiet, the world, or another character", "note": "PROPOSED, DM to confirm — the hum is the other half of her magic."},
-    {"pc": "Mira Sun", "category": "Learned something true about The Quiet, the world, or another character", "note": "PROPOSED, DM to confirm — what the outlines are."},
-    {"pc": "Dakota Whitmore", "category": "Took a meaningful risk for someone else", "note": "PROPOSED, DM to confirm — reached for Nia on purpose."},
-    {"pc": "Marcus \"Mars\" Faraone", "category": "Took a meaningful risk for someone else", "note": "PROPOSED, DM to confirm — the gull."}
+    {
+      "pc": "Morgan Reyes",
+      "category": "Learned something true about The Quiet, the world, or another character",
+      "note": "Counted 2026-12-26 (DM). Said one sentence and watched it turn out true: the printer."
+    },
+    {
+      "pc": "Priya Iyer",
+      "category": "Learned something true about The Quiet, the world, or another character",
+      "note": "Counted 2026-12-26 (DM). The hum: her headaches are the other half of her magic."
+    },
+    {
+      "pc": "Mira Sun",
+      "category": "Took on a complication or scar that will matter later",
+      "note": "Counted 2026-12-26 (DM). Told what the outlines are: the shapes of what's missing are hers to see from now on."
+    },
+    {
+      "pc": "Dakota Whitmore",
+      "category": "Learned something true about The Quiet, the world, or another character",
+      "note": "Counted 2026-12-26 (DM). Reached Nia on purpose and learned the reach is real; the charm never was."
+    },
+    {
+      "pc": "Marcus \"Mars\" Faraone",
+      "category": "Learned something true about The Quiet, the world, or another character",
+      "note": "Counted 2026-12-26 (DM). The gull, named as it happened: he steps between, holstered."
+    }
   ],
   "partyStateAtEnd": "Stress 0 on all five. No new names. Nia has her tote and printer. One being-noticed tick each for Morgan and his two printer backers (who they were was not recorded).",
   "dmReflections": "See notes.md in this directory. The record is thin: the DM reported that the session ran as written and had nothing to add."

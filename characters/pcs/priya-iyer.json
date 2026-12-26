@@ -46,7 +46,7 @@
   "harm": 0,
   "stress": 0,
   "advancements": 1,
-  "marks": 3,
+  "marks": 4,
   "knowsTheyCanCast": true,
   "tryingTooHardSessionsRemaining": 0,
   "dmNotes": {
@@ -65,7 +65,7 @@
   },
   "markBullets": {
     "hardMoment": true,
-    "learned": false,
+    "learned": true,
     "risk": true,
     "against": true,
     "complication": false
