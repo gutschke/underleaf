@@ -25,10 +25,12 @@ back. {{pc:2}} kept him steady. A teenager came flying down the same road, {{pc:
 the way, and the kid went down in the same spot, got straight back up, and left with a
 "yo mamma". That's not over. **A phone rang where no phone works**, and the café found
 the man's wife. The gate had three padlocks on it, and they came apart like they
-weren't trying. The ranger came. The rest of you raced the bikes back and **talked the
-last boat into waiting ten minutes.** Everybody made it.
+weren't trying. The ranger came, and {{pc:2}} and {{pc:3}} rode down with him in her truck. The rest of
+you raced the bikes back, and **{{pc:4}}, still not sweating, talked the last boat into
+waiting ten minutes.** Everybody made it.
 
 Nia texted on the way home: *"so? did you do one without me"*. Nobody answered.
+(You did, actually. Before you'd even got off the boat.)
 
 Then James's friends turned up again, and {{pc:5}}, {{pc:2}} and {{pc:3}} ended the night
 at a very new, very underground club somewhere in Bayshore, in borrowed clothes,

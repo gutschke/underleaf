@@ -3190,7 +3190,8 @@ say were filled in from the run-guide and confirmed by the DM on 2026-12-26.*
   slope with no signal, and the bartender thought the rider's phone had called. The
   ranger later found her radio call to the operator ended in a phone call to the five.
 - **{{pc:3}} caught bike 14's mis-tick** on the board.
-- **The boat was held** ten minutes by persuasion; everyone made it.
+- **The boat was held** ten minutes by persuasion, **mostly {{pc:4}}'s talking** (ordinary
+  rolls, no cast); everyone made it.
 - **Nia's text was ignored**: everyone was confused.
 
 ### What did not fire

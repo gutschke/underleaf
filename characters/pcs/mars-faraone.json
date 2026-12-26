@@ -53,7 +53,7 @@
   "harm": 0,
   "stress": 0,
   "advancements": 1,
-  "marks": 2,
+  "marks": 3,
   "knowsTheyCanCast": true,
   "tryingTooHardSessionsRemaining": 0,
   "dmNotes": {
@@ -61,7 +61,7 @@
     "wantForgedAgainst": "Against a refusal: *\"The paperwork was clean, the notice was legal, and I couldn't stop it.\"*",
     "wantArticulationBeat": "**Ep 6, the dance floor** — he is asked to dance and cannot decline gracefully. **Not an official refusing him — the room OFFERING him something he has no standing to accept or refuse.** His want is *be standing there when it happens*; here presence is the whole ask, and it costs him.",
     "wantSealNote": "**SEALED — never shown to the player. Played behaviour beats it.** See `wants-sealed.md`.",
-    "magicPhase": "Realized (Ep 7, the piñata; ruled). Ep 8 names his ability to him plainly (ruled 2026-09-27; canonical in facts-ledger §50). Release (moment of release) still ahead.",
+    "magicPhase": "Realized (Ep 7, the piñata; ruled). Ep 8 names his ability to him plainly (ruled 2026-09-27; canonical in facts-ledger §50). Release (moment of release) still ahead: not given at the Ep 9 gangway, where he stepped in with the pistol in the car (the DM's tentative ruling held; facts-ledger §56).",
     "intentionUnderPressureNote": "**Note 2026-09-27:** the sheet's intention text below the fold was written DM-side, not by the player. The player's own chargen answers (private, outside the repo) are about protection — being picked on for his height, then mugged — and about fairness: the world favours the well-off, and people should be equal. **His domain (posture / protection) is grounded in those words.** The Dogpatch eviction remains his fictional backstory. The mugging is the cost signature (neck flare). Phase-2 release candidate: a scene where he stands between with the pistol NOT on him, and trouble goes elsewhere anyway — proof the protection is his, not the weapon's.",
     "castDomain": "posture / protection (ruled 2026-09-27; canonical in facts-ledger §50) — **whatever is coming at the people behind him goes somewhere else**: a dog swerves toward a gull, a drunk loses the thread and gets off the bus, a scooter clips a crate instead, a tailing car loses interest. **Trigger: he physically steps between** (\"I stand in front of [them]\"). **The focus works holstered; drawing the pistol counts as aiming** (one tier worse) — the strength is in not needing it. **Works on** a person, animal or object with a direction. **Not** on institutions: once the ticket is filed or the notice served, it is out of his reach. **Boundary with {{pc:2}}:** *something coming at someone* is his; *a body in trouble* is hers. **Persuasion is never his magic** — talking someone round is a CHA / Influence roll. Magic is what charm cannot explain. Cost: bad sleep and the next-day neck flare from the mugging (see costTellPolicy).\n\n**Played record under this domain:** Ep 2's tailing car that lost interest is his FIRST cast (DM ruling 2026-09-27). **Ep 4's door at Vivian's was a successful CHA roll, not a cast** (retconned 2026-09-27). The Ep 7 piñata stays texture — his realization is ruled fired there, but Nia does not cite it as a cast.",
     "costTellPolicy": "The neck (mugging-at-Pier-80 cost signature) is his body cost: **said aloud on every Cheap-or-dearer cast** — a twinge right away, worse the next day — with a bad night's sleep (rules.md, 2026-10-10: the body cost is the Cheap tier's price). Free casts cost nothing. *(Was: prominent on first and Costly+ casts, logged privately ~1 in 3 on Cheap/Free.)* *(2026-09-27: the Ep 4 flare was delivered with a mundane reason — \"you slept badly\" — and stays harmless now that Elena's door is a CHA roll.)*",
@@ -73,7 +73,7 @@
   "markBullets": {
     "hardMoment": false,
     "learned": false,
-    "risk": false,
+    "risk": true,
     "against": true,
     "complication": true
   },

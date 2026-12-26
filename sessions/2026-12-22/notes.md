@@ -60,7 +60,7 @@ wherever they differ. Details the account didn't give were filled in from the ru
   for being easy to pick.
 - **The dock.** {{pc:2}} and {{pc:3}} stayed with the rider until the ranger drove
   them down. The rest raced back on the bikes to hold the boat, and **after some
-  persuasion delayed it the ten minutes it needed.** Everyone made the boat.
+  persuasion, mostly {{pc:4}}'s, delayed it the ten minutes it needed.** Everyone made the boat.
 - **The boat home.** Nia's text came (*"so? did you do one without me"*). **Everyone was
   confused and ignored it.** Then {{pc:5}} ran into James's group again, and got
   himself, {{pc:2}} and {{pc:3}} invited to **a new, very hip underground club somewhere
@@ -115,7 +115,19 @@ wherever they differ. Details the account didn't give were filled in from the ru
   him again.
 - **The speeding teenager** (unnamed): "yo mamma"; {{pc:5}} wants a rematch.
 
-## Not recorded — ask only if it starts to matter
+## Marks — the DM's best guess, applied 2026-12-26
 
-1. **Who rolled to hold the boat**, and with what.
-2. **Marks:** not taken this session.
+Marks were not taken at the table; the DM asked for a best guess. Each takes a category
+the PC had not yet ticked since their last advancement. Everyone is now at **3 / 5**.
+
+| PC | Mark | Why |
+|---|---|---|
+| {{pc:1}} | Took a meaningful risk for someone else | The ferry: a Costly cast for {{pc:4}}'s card, paid for with a very painful hand. |
+| {{pc:2}} | Acted against her own short-term interest | Stayed with the rider instead of racing for the boat. |
+| {{pc:3}} | Took a meaningful risk for someone else | Picked the gate's locks and stayed with the rider, risking the last boat. |
+| {{pc:4}} | Acted against his own short-term interest | Rode the dead e-bike all day, then did most of the talking to hold the boat. |
+| {{pc:5}} | Took a meaningful risk for someone else | Stepped in front of the hand truck coming at {{pc:3}}. |
+
+## Not recorded
+
+Nothing that matters for the next session.

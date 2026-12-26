@@ -26,9 +26,35 @@
     "Dakota Whitmore",
     "Marcus \"Mars\" Faraone"
   ],
-  "summary": "A day trip to Angel Island. On the ferry out, Dakota's mayoral spam campaign ran up $1000 on his card in seconds; Morgan, backed by Mira and Dakota, made the scammers bill each other instead, partly: the charge is still disputed. Mars hit on the prettiest person aboard, who turned out to be James, and spent the day failing to find James's friends at a secret cove nobody would show him. Mars stepped in front of a runaway hand truck and later a speeding teenager. Dakota rode the dead e-bike all day rather than look weak. A rider went off a fire road on bike 14, which the board said was back; Priya steadied him, Dakota said Lucy Brandt's name and a phone rang where phones don't work (the café's landline); someone picked the gate's three locks, and the rest talked the last boat into waiting ten minutes. On the way home they ignored Nia's text, and James invited Mars, Priya and Mira to an underground club in Bayshore, where they were treated like royalty. Dakota took the bus.",
+  "summary": "A day trip to Angel Island. On the ferry out, Dakota's mayoral spam campaign ran up $1000 on his card in seconds; Morgan, backed by Mira and Dakota, made the scammers bill each other instead, partly: the charge is still disputed. Mars hit on the prettiest person aboard, who turned out to be James, and spent the day failing to find James's friends at a secret cove nobody would show him. Mars stepped in front of a runaway hand truck and later a speeding teenager. Dakota rode the dead e-bike all day rather than look weak. A rider went off a fire road on bike 14, which the board said was back; Priya steadied him, Dakota said Lucy Brandt's name and a phone rang where phones don't work (the café's landline); someone picked the gate's three locks, and Dakota, mostly, talked the last boat into waiting ten minutes. On the way home they ignored Nia's text, and James invited Mars, Priya and Mira to an underground club in Bayshore, where they were treated like royalty. Dakota took the bus.",
   "drift": [],
-  "marks": [],
-  "partyStateAtEnd": "Stress: Morgan 1. Being noticed: Morgan 2, Mira 1, Dakota 1, Priya 1, Mars 1. No releases. Dakota's card carries a disputed transaction. Mars, Priya and Mira are at a club in Bayshore; Dakota is home.",
+  "marks": [
+    {
+      "pc": "Morgan Reyes",
+      "category": "Took a meaningful risk for someone else",
+      "note": "DM's best guess (marks not taken at the table): the ferry cast for Dakota's card, a very painful hand."
+    },
+    {
+      "pc": "Priya Iyer",
+      "category": "Acted against your own short-term interest because the story demanded it",
+      "note": "DM's best guess: stayed with the rider instead of racing for the boat."
+    },
+    {
+      "pc": "Mira Sun",
+      "category": "Took a meaningful risk for someone else",
+      "note": "DM's best guess: picked the gate's locks and stayed with the rider."
+    },
+    {
+      "pc": "Dakota Whitmore",
+      "category": "Acted against your own short-term interest because the story demanded it",
+      "note": "DM's best guess: rode the dead e-bike all day, then did most of the talking to hold the boat."
+    },
+    {
+      "pc": "Marcus \"Mars\" Faraone",
+      "category": "Took a meaningful risk for someone else",
+      "note": "DM's best guess: stepped in front of the hand truck coming at Mira."
+    }
+  ],
+  "partyStateAtEnd": "Stress: Morgan 1 (clears overnight). Marks: everyone at 3 / 5. Being noticed: Morgan 2, Mira 1, Dakota 1, Priya 1, Mars 1. No releases. Dakota's card carries a disputed transaction. Mars, Priya and Mira are at a club in Bayshore; Dakota is home.",
   "dmReflections": "See notes.md in this directory. The DM: 'played great and pretty close to as written.' Marks were not taken."
 }
