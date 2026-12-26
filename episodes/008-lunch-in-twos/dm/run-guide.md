@@ -755,4 +755,4 @@ Ask any two of them by name: *"What do you get out of this?"*
 
 > **DM (chat post):** *"The rule from the printer, for the record: trying on purpose costs a step more — unless two of the others back you, each saying what THEY get out of it. Three reasons, not three voices. It's on the handout."*
 
-**Schedule the next session for next week, with no break between them.** In the story, it is the following weekend: Saturday 3 April.
+**Schedule the next session for next week, with no break between them.** In the story, it is the following weekend: Saturday 3 April. **If a real break falls anyway, nothing is lost:** Ep 9's recap restates the rule in one sentence.

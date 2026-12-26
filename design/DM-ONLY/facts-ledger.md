@@ -2858,14 +2858,14 @@ coming at her. **Nia never says "need"** — "the person you're after".
 **Bea is in Sacramento, staying with her daughter.** Never volunteered; only if a
 player presses, and even then Bea confirms nothing. ~~At the end of Ep 8 {{pc:4}}'s
 first reach is laddered toward her (priced Hard, 2 stress). **Nothing happens that
-night, whatever the roll.**~~ *(Withdrawn 2026-10-09; see below.)* **Ep 9's Ocean Beach coda happens regardless** — on her
+night, whatever the roll.**~~ *(Withdrawn 2026-10-09; see below.)* **Ep 9's Ocean Beach coda happens regardless** *(2026-12-21, §54: the coda moved to the opening of Ep 10, at a new venue; "regardless" still holds)* — on her
 terms, with the envelope she was bringing anyway, and **she never says "you
 called?"**. The table may believe he summoned her; the DM never confirms it.
 
 > **Amended 2026-10-09 (DM): the Bea reach is not part of the canonical Ep 8.** If it
 > comes up naturally, it is **Cheap**: she never tried to be unreachable, and she sees
 > them shortly afterwards anyway. **She picks up.** *Panel default, not ruled:* she sounds pleased, is out of town,
-> and says she'll see them soon. **She arranges nothing**, so Ep 9's coda still
+> and says she'll see them soon. **She arranges nothing**, so the coda (Ep 10 since 2026-12-21, §54) still
 > happens on her terms, and she still never says "you called?". The Hard / 2-stress
 > / nothing-that-night pricing above is withdrawn: it priced a reachable person at
 > the unreachable rate.
@@ -2943,8 +2943,7 @@ this wins.*
   cameras: Nia checked**, and it's why she picked it. Her morning text to {{pc:3}}:
   *"nobody films out there, I checked."*
 - **Snacks from Quickly, Irving St at 22nd Ave** (the players' favourite).
-- **Ep 9 is Saturday 3 April 2027** (the cabin weekend), the next session, with no
-  calendar break.
+- **Ep 9 is Saturday 3 April 2027**, the next session in the fiction. *(2026-12-21, §54: it is a day trip to Angel Island, not a cabin weekend; and a real calendar break did fall before it.)*
 
 ### People
 
@@ -2983,7 +2982,7 @@ this wins.*
   from tonight (`world/rules.md`), one per backed or Costly/Hard cast for everyone in it.
   Nobody can reach three tonight, so **no step is taken**; the ticks carry into Ep 9.
   *(The earlier race-horn exception is withdrawn.)* First texture in Ep 9–10
-  (hook-ledger T31).
+  (hook-ledger T31). *(Ep 9 as drafted shows it only if someone reaches three: the deckhand's "you lot have some timing".)*
 - **Played-at-the-table details added 2026-10-10:** Priya hears a low hum (a throb if
   the printer cast was Costly) when the pages come out. **Lunch in twos** is said in
   Scene 4 as how Nia's people live, never as a rule for the five. Scene 6's strangers:
@@ -3066,7 +3065,7 @@ nothing from it is recorded.*
 - **Being noticed (the private tally):** one tick each for {{pc:1}} and his two printer
   backers. **Who the backers were, and their reasons, were not recorded.** Everyone is
   Settled. *(2026-12-21: the DM recalls the backers as {{pc:2}} and {{pc:5}}, not
-  certain.)*
+  certain; §54.)*
 - **Moments of release:** {{pc:2}} has hers (§49). The other four still pay the extra
   step for trying on purpose. *(§50: {{pc:4}}'s quoted prices already count it;
   {{pc:5}} stepping in holstered is not trying.)*
@@ -3081,3 +3080,157 @@ Which past moments were raised in "Magic, or just you?", and so which verdicts o
 us." slip was handed over · whether anyone asked how Nia knows about them (§52's
 invented answer) · whether the lake's strangers were described before the clock ran out.
 **Treat each as unspoken until the DM says otherwise:** an unsaid verdict is still prep.
+
+---
+
+## 54. Ep 9 — "Last Boat": direction changed and canon set in prep (2026-12-21, DM-approved)
+
+**Ep 9 is no longer the cabin retreat.** Packet: `episodes/009-last-boat/`. It is a working
+draft, repaired through four simulated runs; **not yet played**, so everything below is
+prep and stays unspoken until it is said at the table.
+
+### Why it changed
+
+- Ep 8 as played (§53): the five were told what they can do and cast nothing of their own.
+- Three independent proposals (a GM, a screenwriter, an arc consultant) each rejected the
+  cabin: the free cast was declined because nothing of theirs rode on it, and a second
+  quiet session would repeat that.
+- A real calendar gap fell between Ep 8 and Ep 9, which the old plan had forbidden and
+  depended on not happening.
+
+### Set in prep
+
+- **Saturday 3 April 2027** (unchanged from §52). **Angel Island**, by Golden Gate Ferry
+  from the Ferry Building. {{pc:3}} booked the tickets and five e-bikes from the shed at
+  Ayala Cove. They parked at the Embarcadero; whose cars is not said.
+- **The pistol is in a lockbox in the car** (a state park); the keychain is in {{pc:5}}'s
+  pocket and is his focus as usual (§49).
+- **Last boat off the island: 4:50 pm**; a later 5:20 goes to Tiburon. *Real-world basis:
+  operator notices from 2024–25, not verified for spring 2027. If a player knows better,
+  their time wins at the table.* Island geography, phone signal and how a ranger really
+  evacuates someone are assumed, not checked.
+- **One new named person: Lucy Brandt**, wife of an unnamed rider who goes off a fire road
+  on rented bike 14. She says thank you and leaves the same session; no return. The ranger,
+  deckhand and attendant are roles without names (if a player insists on the rider:
+  "Wes", improvised tier, terminal).
+- **The shed's board has bike 14 marked IN** by a mis-tick; that wrong record is why
+  nobody is looking for him, and it is what the dock's sheet repeats.
+- **{{pc:4}} knows the mainland batteries (Fort Baker to Point Bonita) and has never been
+  on the island.**
+- **S1 #4 is the concession's thank-you email** for a visit that hasn't happened yet
+  (replacing the rental-app message at the cabin).
+- **Prices** follow `props/price-card.md` in the packet: each PC on their own axis; the
+  extra step for {{pc:1}} / {{pc:3}} trying alone on purpose until released.
+
+### Rulings (owed at drafting; answered by the DM 2026-12-21)
+
+1. **Release by scenery question** for {{pc:3}} and {{pc:1}}: asked on arrival at the bend,
+   before anything is wrong; a useful answer later turns out to be so. *Default: yes.*
+   {{pc:3}}'s held up as honest in simulation; {{pc:1}}'s is weaker (a binary choice a
+   sharp player may make because it is useful: then it is a cast, priced, no release).
+   **§49's record stands: {{pc:2}}'s release was the conversation with Yui, not the grape;
+   no unprompted cast has yet been ruled a release.**
+2. **"Cheap" on {{pc:1}}'s and {{pc:3}}'s slips** is their price when trying alone on
+   purpose, so their standing price for something that passes for luck is Free. *Default:
+   yes; it matches the printer as played.* If ruled, write it into `world/rules.md`.
+3. **{{pc:5}}'s release** with the pistol in the car. *Default: not tonight.*
+4. **A cast both Costly and backed:** one tick or two. *Default: one.*
+5. **Who backed the printer in Ep 8** (two ticks unplaced, §53).
+
+**Answers (DM, 2026-12-21):** **1 yes** (release by scenery question, as the Ep 9 guide
+has it). **2 yes**, the slip price is the alone-on-purpose price; written into
+`world/rules.md` under "Aiming costs a tier". **3 not tonight, tentatively**: the DM may
+still rule it at the gangway, and if so his release lands in Ep 9. **4 one tick**; written
+into `world/rules.md` and the price card. **5 {{pc:2}} and {{pc:5}}, from the DM's
+memory, which the DM marks as possibly wrong.** Their ticks are placed on that basis:
+{{pc:1}}, {{pc:2}} and {{pc:5}} one tick each. Their reasons were not recorded.
+**Pia (T26): retired unfired**, revivable (hook ledger).
+
+### Moved or retired by this change
+
+| Item | Was | Now |
+|---|---|---|
+| Bea coda (T10; B15 rides it) | opens Ep 9, Ocean Beach | **opens Ep 10, new venue.** "Happens regardless", "never says you called?" and Sacramento (DM-only) all stand (§50) |
+| B18 (outside law firm), B23 (who else pulled the records) | Ortiz voicemail, Ep 9 | **Ep 10, Ortiz in person**, with *closure, or contact?* |
+| {{pc:1}} and Trina, practice call | Ep 9 | **Ep 10** |
+| Prompting owners to call (authoring-rules §7) | ends with Ep 9 | **ends with Ep 10** |
+| MoR({{pc:3}}), MoR({{pc:1}}) | walk-and-talk pairs at the cabin | scenery questions in Ep 9; **fallback Ep 10** |
+| {{pc:3}} naming Kai aloud | Ep 9 walk | **not scheduled**; Ep 9 carries one waiver line only |
+| Pia (T26) | {{pc:3}} runs the name in Ep 9; retires by exhaustion | **retired unfired** (DM, 2026-12-21); revivable if play brings her back |
+| A2 (Reggie named as sensitive) | reactive only, expiring end of Ep 9 | unchanged; Ep 9 offers no opening |
+| Cabin, "zero documents", stress clearing on screen | Ep 9 | **retired** |
+| Ep 5's printed line that Bea answers by voicemail in Ep 9 and turns up in Ep 9 | played guide, not edited | she turns up in **Ep 10** |
+
+### Not done
+
+No Ep 9 continuity snapshot (it waits for the played record). Ep 10 is not re-planned
+beyond the inherited-items list in the outline; it was already MEDIUM-HEAVY.
+
+## 56. Ep 9 played — Last Boat (2026-12-22)
+
+**First established:** Ep 9 (played, off-schedule on a Tuesday). *The played record is
+`sessions/2026-12-22/notes.md`. The DM: "played great and pretty close to as written."
+**Where it differs from §54 (prep canon), this wins.** Items marked (assumed) are from the
+run-guide where the DM's account did not say.*
+
+### What fired
+
+- **The five's first cast of their own, unprompted, on the ferry out.** {{pc:4}}'s mayoral
+  spam campaign (a scam site of "every American cell number" that was really scam
+  call centres) ran up $1000 on his card. {{pc:1}} said what the site had already done, and
+  the scammers billed each other; a random call centre got the bill. Backed by {{pc:3}}
+  and {{pc:4}}; a record, so **Costly**; rolled 7, **"works partly"**: **{{pc:4}}'s card
+  carries a disputed transaction.** {{pc:1}}: 1 stress, a very painful hand.
+- **{{pc:5}} stepped in twice:** the hand truck at the gangway (Cheap) and the speeding
+  teenager at the bend (assumed Cheap). The teenager went down where the rider had,
+  recovered at once and left with a "yo mamma".
+- **{{pc:2}} steadied the rider** enough to stand for up to a minute (assumed Cheap). Her
+  hum may have come faintly at the gangway; she didn't notice it.
+- **{{pc:4}} reached Lucy Brandt** (assumed, as written): the café's landline rang on a
+  slope with no signal, and the bartender thought the rider's phone had called. The
+  ranger later found her radio call to the operator ended in a phone call to the five.
+- **{{pc:3}} caught bike 14's mis-tick** on the board.
+- **The boat was held** ten minutes by persuasion; everyone made it.
+- **Nia's text was ignored**: everyone was confused.
+
+### What did not fire
+
+- **No releases.** {{pc:3}} said the post had once said something about a fire road, the
+  rest faded: no name, so no release. {{pc:1}} said **locked, three interlocking Master
+  locks**: no release. **Both still pay the extra step.** **{{pc:5}}'s release was not
+  given** (the tentative ruling held; assumed).
+- **The locks were picked by hand** while the ranger was on her way and all three
+  practically fell apart. **The table settled on "Master locks are easy to pick".** Not
+  a cast (assumed); never explain it otherwise.
+- **No cast on the dead e-bike.** {{pc:4}} took it and rode it all day, pretending not to
+  strain: a candidate doesn't show weakness.
+- **No price was asked before it was offered.** No thank-you from Lucy (too rushed);
+  **her exit is done.** Nobody reached three ticks, so the deckhand's line did not run.
+
+### State carried forward
+
+- **Stress:** {{pc:1}} 1. Nobody else (assumed).
+- **Being noticed:** {{pc:1}} 2 · {{pc:2}} 1 · {{pc:3}} 1 · {{pc:4}} 1 · {{pc:5}} 1. All Settled.
+- **{{pc:4}}'s disputed transaction. DM-ONLY: it is decided in his favour. Never say so,
+  and never let it come up as a threat.** It can surface once as texture (a "still under
+  review" email); it costs him nothing.
+- **In-game time:** late on the night of Saturday 3 April 2027. {{pc:2}}, {{pc:3}} and
+  {{pc:5}} are at a club in Bayshore; {{pc:4}} went home by public transport.
+
+### Improvised at the table (tracked, not planned)
+
+- **James**: flamboyant, friendly, a Saturday regular of the island's "secret cove" (a
+  clothing-optional beach, only ever implied) with a group of friends; a loft; a roommate
+  nobody met; an underground club somewhere in Bayshore that opened recently. {{pc:5}}
+  hit on him on the ferry; he was flattered. **No plan to bring him back.** The players
+  may make the group a running joke, like the Ocean Beach teenagers, or never mention it
+  again. Their choice.
+- **The vice-squad claim**: *"my roommate sleeps with a cop on the vice squad, and he
+  straightened things out for us"*, about the club's missing licence. **Unconfirmed
+  bluster.** Tracked in case it ever makes a convenient hook. **Never connect it to Ortiz
+  or to any record the campaign cares about** unless the DM decides to.
+- **The speeding teenager** (unnamed): {{pc:5}}'s player wants a rematch to embarrass him.
+  A player-stated intent, not a hook.
+- **Possibly a Dakota-for-Mayor QR code on the fire-road marker post.** Color.
+- **Tone, for anything that returns:** San Francisco color, written between the lines.
+  PG-13, at about the level of *Mrs. Doubtfire*.

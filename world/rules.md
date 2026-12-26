@@ -165,7 +165,7 @@ Watched records, anchor sites and strain relief are part of the step-2 judgement
 
 The DM advances and retreats the state aloud in fiction, never by number: *"You're starting to feel watched."* *"Things have eased; nobody's mentioned your luck in a while."* The Skeptic player needs to see the cost; the Wonder Chaser needs the state to feel like part of the world. The ladder serves both.
 
-**How it moves — a private DM tally, never spoken** *(DM, 2026-10-10)*. One tick per Costly or Hard cast, and per backed cast, **for everyone in it** — but backing that doesn't change the price isn't backing, and ticks nobody. **While Frayed, Cheap casts tick too.** **Three ticks = one step up. A quiet session (no ticks) = one step down** (faster with deliberate withdrawal, letting the records around them go stale). **Strained makes every cast a step dearer; Seized makes Hard the minimum.** The players only ever hear the step, in the fiction.
+**How it moves — a private DM tally, never spoken** *(DM, 2026-10-10)*. One tick per Costly or Hard cast, and per backed cast, **for everyone in it**; a cast that is both Costly (or Hard) and backed is still **one** tick *(DM, 2026-12-21)* — but backing that doesn't change the price isn't backing, and ticks nobody. **While Frayed, Cheap casts tick too.** **Three ticks = one step up. A quiet session (no ticks) = one step down** (faster with deliberate withdrawal, letting the records around them go stale). **Strained makes every cast a step dearer; Seized makes Hard the minimum.** The players only ever hear the step, in the fiction.
 
 *(Changed 2026-10-10: the first step was "Quiet", too close to The Quiet; it is **Settled**, as the player handout already said. Before the tally the ladder had no rate, so it never moved at the table and backing was effectively free.)*
 
@@ -215,6 +215,8 @@ For the sample campaign, PCs *can* cast from session one but do not know it. The
 3. **Aiming costs a tier** (from realization onward): a cast the PC is deliberately *aiming* resolves **one plausibility tier worse** (Free → Cheap, Cheap → Costly, Costly → Hard; Hard stays Hard). Unaimed casts are unaffected.
 
    **Aiming = reaching for magic, rather than acting for its own sake** *(DM, 2026-10-10)*. Asking the price is never aiming. Acting on instinct for someone in trouble is not aiming: Mars stepping in with the pistol holstered, Priya grabbing someone who's choking. Drawing the pistol is. **Mars's step-in is instinctive by construction** (DM, 2026-10-10): even a step-in he chooses ahead of time is unaimed while the pistol stays holstered — the strength is in not needing it. When in doubt, it's aiming if the player is choosing to *use magic*.
+
+   **A price on a PC's slip is the price for trying on purpose, alone** *(DM, 2026-12-21)*. Until that PC's release, the slip already counts the extra step, so the standing price of the same effect when it simply happens, passing for luck, is one step cheaper: Cheap on the slip means Free as luck. This matches the printer in Ep 8 and Dakota's reach prices, which already include his aiming.
 
 The cost is framed in-fiction: *"Now that you know magic exists, you're trying. Trying breaks intent."* The end-condition is concrete and player-perceivable: the PC must experience **one quiet moment of release** — a calming conversation, an emotional acceptance, an unforced spontaneous cast they didn't aim for.
 

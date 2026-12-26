@@ -35,8 +35,9 @@ It changes nothing at the table.*
 > invented on the spot when the DM needed names for a dancer's late wife. She was
 > then given a hook, a fire-by and a scheduled beat — **an improvised noun promoted
 > to load-bearing without anyone applying the authored bar to it.** She survives
-> the bar *(her exit is writable: Ep 9, the records confirm the family and explain
-> nothing, retires the same session by exhaustion)* — **but the test should have
+> the bar *(her exit is writable: the records confirm the family and explain
+> nothing, retires the same session by exhaustion; it was written for Ep 9 and is
+> unscheduled since 2026-12-21, facts-ledger §54)* — **but the test should have
 > been run before the promotion, not after.**
 
 **Bernard was improvised too, and categorised correctly:** *"HIS JOB IS DONE.
@@ -253,19 +254,22 @@ FAILURE TELL: a bought NPC delivering something the owner could have asked for.
 
 **"Exceptionally" means one thing:** the NPC appears unasked only while **doing
 their own job on somebody else's business**, and never to hand over something
-the owner could have asked for. Ortiz's Ep 9 voicemail to {{pc:1}} about his
-father's case passes: that is her caseload, not {{pc:4}}'s asset. Alaia's
+the owner could have asked for. Ortiz raising {{pc:1}}'s father's case with him
+unasked (Ep 10, in person; it was an Ep 9 voicemail until 2026-12-21) passes: that
+is her caseload, not {{pc:4}}'s asset. Alaia's
 scheduled Ep 8 text failed the test and was removed on 2026-09-24.
 
 ```
 RULE — The DM prompts owners to call, heavily at first.
 PROTECTS:   the table learning a mechanic it has never used.
 SCOPE:      the three owners above.
-TRIGGER:    session openings and between-session messages, Eps 7–9.
+TRIGGER:    session openings and between-session messages, Eps 7–10.
 RELEASE:    per player, after one unprompted call. For everyone, at the end
-            of Ep 9. After that, cards on the table only.
+            of Ep 10. After that, cards on the table only.
+            (Was Ep 9; moved 2026-12-21 with Trina's practice call,
+            facts-ledger §54.)
 RETIRES BY: exhaustion | expiry
-FAILURE TELL: in Ep 9 somebody still calls only when prompted -> design
+FAILURE TELL: in Ep 10 somebody still calls only when prompted -> design
             conversation, not more prompting.
 ```
 
@@ -279,7 +283,8 @@ spotlight:**
   performed test with her; that is Nia's job in Ep 8.**
 - **Between Eps 8 and 9, by text: {{pc:2}} and Alaia.** Only after Nia has spoken,
   because Alaia must not confirm the network first.
-- **Ep 9: {{pc:1}} and Trina.** She prices the job and her answer arrives later as
+- **Ep 9: {{pc:2}} and Alaia again, one prompt.** The card is on the table at the cove; she knows who is on duty on the island.
+- **Ep 10 (moved from Ep 9, 2026-12-21): {{pc:1}} and Trina.** She prices the job and her answer arrives later as
   B23: a confirmed pattern, nobody named. **Never prompt Trina toward the father
   thread**; it must not get a lead.
 

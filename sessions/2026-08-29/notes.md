@@ -157,9 +157,10 @@ clerk who has already done one favour today, and it protects the firewall.
 > for exactly this instinct: **an outside law firm made three inquiries to Ortiz
 > about the same SSN about eight months ago, asked three questions, and dropped
 > it when she said she needed a subpoena.** She does not know who they act for.
-> **It is scheduled for Ep 9 and should NOT be deployed early** — but if the
+> **It is scheduled for Ep 9** *(corrected 2026-12-21: now Ep 10, in Ortiz's mouth, in
+> person; facts-ledger §54)* **and should NOT be deployed early** — but if the
 > party keeps digging at "who else has been looking," that is the thread that
-> pays it off, and Ep 9 will land much harder for their having asked first.
+> pays it off, and that session will land much harder for their having asked first.
 
 ---
 

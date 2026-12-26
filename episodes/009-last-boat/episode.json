@@ -1,0 +1,42 @@
+{
+  "$schemaVersion": "0.1.0",
+  "name": "Last Boat",
+  "summary": "The first session of Season 2. The five take the ferry to Angel Island for an afternoon on rental e-bikes. {{pc:1}}'s e-bike is dead before they leave the cove. An hour before the last boat, at a bend on the far side of the island, they find a rider who went off a fire road ninety minutes ago: cold, a bad ankle, and nobody looking for him, because the bike shed's board says his bike came back. Every problem has two prices, the slow way and their way, and every slow way pushes the ranger's truck further behind the last boat. At the dock the deckhand's sheet says everybody is aboard. They hold the boat, or they don't. On the water home, Nia texts.",
+  "prerequisites": [
+    "001-unattended-baggage",
+    "002-the-archivists-index",
+    "003-bodie-convergence",
+    "004-the-sacramento-visit",
+    "005-the-one-page",
+    "006-eight-twenty-sharp",
+    "007-the-fourth-birthday",
+    "008-lunch-in-twos"
+  ],
+  "hooks": [
+    "Nia left the five with the rules in their hands and one instruction: do one without her.",
+    "{{pc:3}} booked a Saturday on Angel Island: the ferry, and five e-bikes.",
+    "The Ocean Beach teenagers are still in the group chat."
+  ],
+  "scenes": [],
+  "dmDocs": [
+    "dm/run-guide.md",
+    "dm/pacing.md",
+    "dm/story-of-the-session.md"
+  ],
+  "inGameDate": "Saturday 3 April 2027, afternoon — one week after the picnic at Spreckels Lake",
+  "arcBeats": [
+    "Every obstacle is quoted in two prices, the slow way in time and their way in their own bodies, and the slow way always works.",
+    "{{pc:5}} steps in front of something coming at someone, with the pistol locked in the car.",
+    "{{pc:4}} reaches a stranger's wife by her full name, and the ranger asks which fire road.",
+    "If the DM rules it in, {{pc:1}} and {{pc:3}} each answer a plain question on arrival, and later the answer turns out to be so: the extra step for trying is gone for them. As played, neither answer paid off: both still pay the extra step.",
+    "At the dock, what the hill cost is paid: a hold, a price, or the 5:20 to Tiburon.",
+    "Nia asks whether they did one without her. As played, they had (on the ferry, before the island), and nobody answered her."
+  ],
+  "tags": [
+    "season-opener",
+    "the-five-together",
+    "a-clock",
+    "two-prices",
+    "nobody-fails"
+  ]
+}

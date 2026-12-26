@@ -597,7 +597,7 @@ A beat later she realises what Mateo's tidy-up means for the document in {{pc:1}
 
 She laughs. **She isn't troubled by it. She means it.** Then she is gone and the scene is over.
 
-**Then the joke starts.** From here she stops picking up — every contact goes to voicemail. **She does answer eventually: a real voicemail back in Ep 9, and in person again in Ep 10.** What ends tonight is the version of her who comes down to the lobby to collect you. Every subsequent contact is a real voicemail — the outgoing-greeting recording is in the audio assets, and the likeliest first use is tonight, from Bea's porch.
+**Then the joke starts.** From here she stops picking up — every contact goes to voicemail. **She does answer eventually: in person again in Ep 10.** What ends tonight is the version of her who comes down to the lobby to collect you. Every subsequent contact is a real voicemail — the outgoing-greeting recording is in the audio assets, and the likeliest first use is tonight, from Bea's porch.
 
 *(There is a second thread — an outside law firm that made inquiries about the same SSN eight months ago. It waits for a later session. Do not deploy it here; this scene is full.)*
 
@@ -1052,7 +1052,7 @@ Nothing is disturbed. Nothing is missing. Nobody has searched the place. **It is
 
 **Do not reward the break-in with a document.** Records in this house surface *retrospectively*, confirming a shape the party has already established — never *responsively*, because they went looking. A document found by breaking in is the second kind, and it spends the mechanic permanently.
 
-**Her absence is mundane.** She is fine and she turns up in Ep 9. Play the ambiguity straight-faced and let their dread be their own — never confirm it either way.
+**Her absence is mundane.** She is fine and she turns up in Ep 10. Play the ambiguity straight-faced and let their dread be their own — never confirm it either way.
 
 ## Step 3 — The argument: do we call tonight?
 
