@@ -4,7 +4,7 @@
 written."** Played off-schedule on **Tuesday 22 December 2026** (the Saturday was busy).
 Where this says "as written", the source is the run-guide
 (`episodes/009-last-boat/dm/run-guide.md`). Played detail wins over the run-guide
-wherever they differ. Items marked **(assumed)** are the DM's to confirm.*
+wherever they differ. Details the account didn't give were filled in from the run-guide and confirmed by the DM on 2026-12-26.*
 
 ---
 
@@ -48,17 +48,17 @@ wherever they differ. Items marked **(assumed)** are the DM's to confirm.*
   down in the same spot as the first man, recovered at once and raced off shouting
   something about "yo mamma". {{pc:5}}'s player took it as a challenge: one day, find
   him and embarrass him.
-- **The phone that shouldn't have worked** (**assumed: {{pc:4}}'s reach**, as written:
+- **The phone that shouldn't have worked** (**{{pc:4}}'s reach**, as written:
   the rider gave his wife's full name; busy, not avoiding him, so Cheap, alone; hoarse
   after). There is no signal on that slope, but a phone rang anyway: the bartender at the café, on the café's landline, sure he'd just
   been called from the rider's phone. **Lucy Brandt, the rider's wife, was found**
   through the café and ran off to fetch the ranger. The call had to end; it was on the
   café's landline. The ranger then called them, and was puzzled that her radio call to
   the operator ended in a phone call connected to the group.
-- **The gate.** With the ranger on her way, someone picked the locks by hand, and all
+- **The gate.** With the ranger on her way, **{{pc:3}} picked the locks by hand** (the only one of the five who can; the DM's best recollection), and all
   three practically fell apart. The players decided it was just Master locks, famous
   for being easy to pick.
-- **The dock.** {{pc:2}} and one other stayed with the rider until the ranger drove
+- **The dock.** {{pc:2}} and {{pc:3}} stayed with the rider until the ranger drove
   them down. The rest raced back on the bikes to hold the boat, and **after some
   persuasion delayed it the ten minutes it needed.** Everyone made the boat.
 - **The boat home.** Nia's text came (*"so? did you do one without me"*). **Everyone was
@@ -80,9 +80,10 @@ wherever they differ. Items marked **(assumed)** are the DM's to confirm.*
 - **Nobody thought of using magic to reach the new acquaintances.**
 - **No thank-you from Lucy:** everyone was too rushed. Her exit is done.
 - **Neither release question paid off.** {{pc:3}} gave no name for the post, and
-  {{pc:1}} said locked, so both still pay the extra step for trying on purpose
-  **(assumed: the DM to confirm neither was ruled a release at the table).**
-- **{{pc:5}}'s release was not given** (the tentative ruling held) **(assumed)**.
+  {{pc:1}} said locked, so both still pay the extra step for trying on purpose.
+- **{{pc:5}}'s release was not given** (the tentative ruling held).
+- **The concession's thank-you email** (the episode's flattening beat, S1 #4) **did not
+  run.** Still owed.
 
 ## What you were watching for
 
@@ -97,8 +98,7 @@ wherever they differ. Items marked **(assumed)** are the DM's to confirm.*
 
 ## State at the end
 
-- **Stress:** {{pc:1}} 1 (the ferry). Nobody else is known to have marked stress
-  **(assumed)**.
+- **Stress:** {{pc:1}} 1 (the ferry). Nobody else.
 - **Being noticed:** {{pc:1}} 2, {{pc:3}} 1, {{pc:4}} 1, {{pc:2}} 1, {{pc:5}} 1, all from
   the printer and the ferry (the reach was Cheap and alone, so no tick). Nobody reached three on the night, so the
   deckhand's line didn't run.
@@ -117,10 +117,5 @@ wherever they differ. Items marked **(assumed)** are the DM's to confirm.*
 
 ## Not recorded — ask only if it starts to matter
 
-1. **Whether the phone call was {{pc:4}}'s reach** (assumed, as the guide has it).
-2. **The prices of {{pc:2}}'s stabilising cast and {{pc:5}}'s second step-in**
-   (assumed Cheap each, so no ticks).
-3. **Who picked the locks, and whether it was an ordinary roll or a cast.**
-4. **Who stayed with the rider besides {{pc:2}}**, and who rolled to hold the boat.
-5. **Whether the concession's thank-you email** (S1 #4) was read on the ferry.
-6. **Marks:** not taken this session.
+1. **Who rolled to hold the boat**, and with what.
+2. **Marks:** not taken this session.

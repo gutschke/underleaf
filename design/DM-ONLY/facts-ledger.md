@@ -3170,8 +3170,8 @@ beyond the inherited-items list in the outline; it was already MEDIUM-HEAVY.
 
 **First established:** Ep 9 (played, off-schedule on a Tuesday). *The played record is
 `sessions/2026-12-22/notes.md`. The DM: "played great and pretty close to as written."
-**Where it differs from §54 (prep canon), this wins.** Items marked (assumed) are from the
-run-guide where the DM's account did not say.*
+**Where it differs from §54 (prep canon), this wins.** Details the DM's account did not
+say were filled in from the run-guide and confirmed by the DM on 2026-12-26.*
 
 ### What fired
 
@@ -3182,11 +3182,11 @@ run-guide where the DM's account did not say.*
   and {{pc:4}}; a record, so **Costly**; rolled 7, **"works partly"**: **{{pc:4}}'s card
   carries a disputed transaction.** {{pc:1}}: 1 stress, a very painful hand.
 - **{{pc:5}} stepped in twice:** the hand truck at the gangway (Cheap) and the speeding
-  teenager at the bend (assumed Cheap). The teenager went down where the rider had,
+  teenager at the bend (Cheap). The teenager went down where the rider had,
   recovered at once and left with a "yo mamma".
-- **{{pc:2}} steadied the rider** enough to stand for up to a minute (assumed Cheap). Her
+- **{{pc:2}} steadied the rider** enough to stand for up to a minute (Cheap). Her
   hum may have come faintly at the gangway; she didn't notice it.
-- **{{pc:4}} reached Lucy Brandt** (assumed, as written): the café's landline rang on a
+- **{{pc:4}} reached Lucy Brandt** by her full name, as written (Cheap, alone; hoarse after): the café's landline rang on a
   slope with no signal, and the bartender thought the rider's phone had called. The
   ranger later found her radio call to the operator ended in a phone call to the five.
 - **{{pc:3}} caught bike 14's mis-tick** on the board.
@@ -3198,18 +3198,18 @@ run-guide where the DM's account did not say.*
 - **No releases.** {{pc:3}} said the post had once said something about a fire road, the
   rest faded: no name, so no release. {{pc:1}} said **locked, three interlocking Master
   locks**: no release. **Both still pay the extra step.** **{{pc:5}}'s release was not
-  given** (the tentative ruling held; assumed).
-- **The locks were picked by hand** while the ranger was on her way and all three
-  practically fell apart. **The table settled on "Master locks are easy to pick".** Not
-  a cast (assumed); never explain it otherwise.
+  given** (the tentative ruling held).
+- **{{pc:3}} picked the locks by hand** (her sheet's Kwikset line; the DM's best
+  recollection) while the ranger was on her way, and all three practically fell apart. **The table settled on "Master locks are easy to pick".** Not
+  a cast; never explain it otherwise. {{pc:3}} then stayed with the rider, with {{pc:2}}.
 - **No cast on the dead e-bike.** {{pc:4}} took it and rode it all day, pretending not to
   strain: a candidate doesn't show weakness.
-- **No price was asked before it was offered.** No thank-you from Lucy (too rushed);
+- **No price was asked before it was offered.** **S1 #4, the concession's thank-you email, did not run: still owed.** No thank-you from Lucy (too rushed);
   **her exit is done.** Nobody reached three ticks, so the deckhand's line did not run.
 
 ### State carried forward
 
-- **Stress:** {{pc:1}} 1. Nobody else (assumed).
+- **Stress:** {{pc:1}} 1. Nobody else.
 - **Being noticed:** {{pc:1}} 2 · {{pc:2}} 1 · {{pc:3}} 1 · {{pc:4}} 1 · {{pc:5}} 1. All Settled.
 - **{{pc:4}}'s disputed transaction. DM-ONLY: it is decided in his favour. Never say so,
   and never let it come up as a threat.** It can surface once as texture (a "still under
